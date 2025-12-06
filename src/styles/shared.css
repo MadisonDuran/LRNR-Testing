@@ -1,0 +1,388 @@
+/* shared.css */
+
+/* ------------------- RESET ------------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  height: 100%;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  color: #222;
+  background-color: #fff;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ------------------- NAVBAR ------------------- */
+.navbar {
+  background-color: #ffffff;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar-brand {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.menu-toggle {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: #333;
+}
+
+.navbar-nav {
+  list-style: none;
+  display: none;
+  flex-direction: column;
+  align-items: flex-end;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: #ffffff;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.navbar-nav.active {
+  display: flex;
+}
+
+.nav-link {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  color: #333;
+  transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+  color: #4912a8;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 0.5rem;
+}
+
+.logo:focus {
+  outline: none;
+}
+
+.logo:focus-visible {
+  outline: 2px solid #a855f7;
+  outline-offset: 2px;
+}
+
+.logoIcon {
+  width: 2.5rem;
+  height: 2.5rem;
+  background: linear-gradient(to bottom right, #60a5fa, #a855f7);
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sparkle {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: white;
+}
+
+.logoText {
+  font-size: 1.5rem;
+  margin: 0;
+}
+
+.divider {
+  color: #9ca3af;
+}
+
+/* ------------------- FOOTER ------------------- */
+.shared__footer {
+  width: 100%;
+  background: linear-gradient(135deg, #4c1d95 0%, #6366f1 25%, #8b5cf6 50%, #a855f7 75%, #c084fc 100%);
+  color: #ffffff;
+  padding: 2rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0rem;
+  position: relative;
+  overflow: hidden;
+  margin-top: auto;
+}
+
+
+
+.shared__footer::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #ffffff, transparent);
+  opacity: 0.3;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 3rem;
+  width: 100%;
+}
+
+.shared__footer h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.col__1 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  min-width: 150px;
+}
+
+.col__2 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: center;
+  min-width: 150px;
+}
+
+.footer-brand {
+  display: flex;
+  justify-content: center;
+  min-width: 150px;
+}
+
+.footer-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer-logoIcon {
+  width: 3rem;
+  height: 3rem;
+  background: linear-gradient(to bottom right, #60a5fa, #a855f7);
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-logoIcon .sparkle {
+  width: 1.5rem;
+  height: 1.5rem;
+  color: white;
+}
+
+.footer-logoText {
+  font-size: 1.25rem;
+  margin: 0;
+  color: #ffffff;
+  text-align: center;
+}
+
+.col__2 a {
+  display: block;
+  color: #ffffff;
+  transition: all 0.3s ease;
+}
+
+.col__2 a:hover {
+  color: #8b5cf6;
+  transform: translateX(2px);
+}
+
+.social__links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.social__links i {
+  font-size: 20px;
+  margin: 0 8px;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  padding: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.social__links i:hover {
+  color: #ffffff;
+  background: linear-gradient(45deg, #60a5fa, #8b5cf6);
+  transform: translateY(-2px) scale(1.1);
+  box-shadow: 0 4px 15px rgba(139, 92, 246, 0.4);
+}
+
+.footer__copyright {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  text-align: center;
+}
+
+/* ------------------- RESPONSIVE ------------------- */
+
+/* Mobile */
+@media screen and (max-width: 767px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+  }
+
+  .col__1,
+  .col__2,
+  .footer-brand {
+    width: 100%;
+    min-width: auto;
+  }
+
+  .footer-brand {
+    order: -1;
+  }
+
+  .shared__footer {
+    gap: 1rem;
+  }
+}
+
+/* Tablet */
+@media screen and (min-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .navbar-nav {
+    display: flex !important;
+    position: static;
+    flex-direction: row;
+    gap: 2rem;
+    background: none;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+
+  .col__1,
+  .col__2 {
+    flex: 1;
+  }
+
+  .social__links {
+    margin-top: 1rem;
+    text-align: center;
+  }
+
+  .footer__copyright {
+    text-align: center;
+  }
+}
+
+/* Desktop */
+@media screen and (min-width: 1024px) {
+  .navbar {
+    padding: 1.2rem 4rem;
+  }
+
+  .shared__footer {
+    padding: 2.5rem 4rem;
+  }
+}
+
+/* BubbleAnimation Styles */
+
+.bubble-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 9999px;
+}
+
+.highlightTop,
+.highlightSecondary {
+  position: absolute;
+  border-radius: 9999px;
+}
+
+.highlightEdge {
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+}
+
